@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+instagram_session.json
+
+all_comments.csv
+product_comments.csv
+comments_with_sentiment.csv
+product_sentiment_summary.csv
